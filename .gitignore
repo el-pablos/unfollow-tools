@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+instagram-bot*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test coverage
+coverage/
+
+# Playwright artifacts
+playwright-report/
+test-results/
+screenshots/
+
+# Error screenshots
+error-*.png
+
+# Misc
+*.har
+log
+

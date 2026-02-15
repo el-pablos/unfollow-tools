@@ -1,0 +1,24 @@
+{
+  "name": "instagram-unfollow-tool",
+  "version": "1.0.0",
+  "description": "Automated Instagram unfollow tool using Playwright",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "start": "node src/index.js",
+    "diagnose": "node diagnose-login.js",
+    "diagnose-selectors": "node src/diagnose-selectors.js"
+  },
+  "keywords": ["instagram", "automation", "playwright", "unfollow"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
+
